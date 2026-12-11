@@ -1,0 +1,15 @@
+services:
+  docintel:
+    build: .
+    ports:
+      - "8000:8000"
+    env_file:
+      - .env
+    environment:
+      DOCINTEL_DATABASE_PATH: /app/data/docintel.sqlite3
+    volumes:
+      - docintel-data:/app/data
+    restart: unless-stopped
+
+volumes:
+  docintel-data:

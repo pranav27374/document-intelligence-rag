@@ -1,0 +1,4 @@
+{"id":"leave-days","question":"How many paid annual leave days does a full-time employee receive?","relevant_phrases":["18 days of paid annual leave"]}
+{"id":"remote-work","question":"How often can an employee work remotely?","relevant_phrases":["up to two days per week"]}
+{"id":"learning-budget","question":"What is the annual learning allowance?","relevant_phrases":["INR 20,000 per financial year"]}
+{"id":"security-mfa","question":"What authentication control is required for company accounts?","relevant_phrases":["multi-factor authentication"]}
